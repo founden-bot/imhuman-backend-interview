@@ -47,6 +47,8 @@ Use the [reviewer questions](./REVIEW.md) or [print the one-page scorecard](./sc
 
 ImHuman gives applicants a separate coding task and asks them to explain their answer aloud. They choose whether to share a Work Passport. You can [try a sample result](https://imhuman.cc/sample-passport?field=software-eng&checks=skill_sandbox&opens=1&utm_source=github&utm_medium=template&utm_campaign=backend-interview) or [set up a free check for your own vacancy](https://imhuman.cc/gate-link?field=software-eng&checks=skill_sandbox&from=interview-kit&utm_source=github&utm_medium=template&utm_campaign=backend-interview). Opening an applicant’s shared result costs one credit.
 
+[Draft the invitation in Zapier Tables](./shortlist/). Start with a sample job. Review the draft, then send it yourself from your hiring system. The workflow needs no candidate details.
+
 ## Reuse
 
 You may copy and adapt the exercise, tests and scorecard for interview practice and hiring. The ImHuman name and logo identify the original publisher.

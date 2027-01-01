@@ -1,0 +1,7 @@
+Build a two-step Zap named "Draft a candidate check invitation with ImHuman" using only Zapier Tables.
+Trigger on New Record in my private "Interview shortlist" table. Use the sample record for testing.
+Use Update Record on the same table. Map Record ID from the trigger each time. Write only Invitation and Review. Leave the input fields unchanged.
+In Invitation, replace [Role] and [Gate Link] with the corresponding fields from the trigger record. Use this text:
+Thanks for applying for [Role]. Before we meet, please open [Gate Link] to see the requested checks. It is free for you. You decide whether to share your result with us. Reply here if you need another way to do the check.
+Set Review to the fixed URL https://imhuman.cc/app?tab=employer
+Leave the Zap off for me to test. Do not send a message or create any other steps.
