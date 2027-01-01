@@ -43,6 +43,6 @@ An unanswered question is a reason to follow up. It does not establish fraud or 
 
 For a practice review, use this [sample work result](https://imhuman.cc/sample-passport?field=software-eng&checks=skill_sandbox&opens=1&utm_source=github&utm_medium=template&utm_campaign=interview_checklist) from ImHuman. Which claim does the exercise support? What would you still need to ask?
 
-For a separate work sample, [set up a backend task](https://imhuman.cc/gate-link?field=software-eng&checks=skill_sandbox&role=Backend+engineer&from=checklist&utm_source=github&utm_medium=template&utm_campaign=interview_checklist). Applicants choose whether to share a result. Opening a shared result costs one credit.
+For a separate work sample, [set up a backend task](https://imhuman.cc/gate-link?field=software-eng&checks=skill_sandbox&from=checklist&utm_source=github&utm_medium=template&utm_campaign=interview_checklist). Applicants choose whether to share a result. Opening a shared result costs one credit.
 
 You can reuse and edit this worksheet in a private hiring process. Keep applicant details and responses out of public issues and pull requests.
