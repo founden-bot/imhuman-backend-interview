@@ -43,6 +43,8 @@ Use this template to make a private copy, or send one starter file directly. Agr
 
 Use the [reviewer questions](./REVIEW.md) or [print the one-page scorecard](./scorecard.pdf). Both cover the same evidence. The exercise is public, so familiarity with it is possible. A passing run alone cannot tell you who wrote the fix.
 
+If you want to discuss a past project without asking for code, use the [remote interview checklist](./REMOTE.md). Ask about a decision the developer made, then change one detail in a delivery problem. Use the same questions across the panel.
+
 ## For screening before a call
 
 ImHuman gives applicants a separate coding task and asks them to explain their answer aloud. They choose whether to share a Work Passport. You can [try a sample result](https://imhuman.cc/sample-passport?field=software-eng&checks=skill_sandbox&opens=1&utm_source=github&utm_medium=template&utm_campaign=backend-interview) or [set up a free check for your own vacancy](https://imhuman.cc/gate-link?field=software-eng&checks=skill_sandbox&from=interview-kit&utm_source=github&utm_medium=template&utm_campaign=backend-interview). Opening an applicant’s shared result costs one credit.
