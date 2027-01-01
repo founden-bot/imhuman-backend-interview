@@ -43,6 +43,8 @@ Use this template to make a private copy, or send one starter file directly. Agr
 
 Use the [reviewer questions](./REVIEW.md) or [print the one-page scorecard](./scorecard.pdf). Both cover the same evidence. The exercise is public, so familiarity with it is possible. A passing run alone cannot tell you who wrote the fix.
 
+Prefer a whiteboard or team template? Copy the [Figma interview board](https://www.figma.com/community/file/1720888920870790711/remote-coding-interview-board), the [Notion checklist](https://rapid-watcher-d09.notion.site/Remote-interview-checklist-44839027dab78080bcb8c13b1e1460b2), or the [Airtable scorecard](https://www.airtable.com/universe/expcEfTrBYdMKb7Bx/remote-interview-scorecard).
+
 If you want to discuss a past project without asking for code, use the [remote interview checklist](./REMOTE.md). Ask about a decision the developer made, then change one detail in a delivery problem. Use the same questions across the panel.
 
 ## For screening before a call
