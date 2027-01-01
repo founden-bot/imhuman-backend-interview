@@ -6,6 +6,8 @@ Make one reusable draft for each job. Your table holds the job title, a public G
 
 ## Try it with the sample job
 
+[Preview the invitation and download a sample for another role](https://imhuman.cc/gate-link/zapier?utm_source=github&utm_medium=template&utm_campaign=shortlist), or use the Backend engineer example here.
+
 1. Download [interview-shortlist.csv](./interview-shortlist.csv) using the raw download button. Import it as a new private table called **Interview shortlist** in Zapier Tables. Keep the first row as headers.
 2. Check the fields. Use text for **Role**, URL or text for **Gate Link** and **Review**, and long text for **Invitation**. If the importer skips empty columns, add them with those exact names.
 3. The sample link opens an [example result](https://imhuman.cc/sample-passport?field=software-eng&checks=skill_sandbox&opens=1&utm_source=github&utm_medium=template&utm_campaign=shortlist). It cannot accept a submission. Keep it for testing only.
@@ -15,8 +17,8 @@ Make one reusable draft for each job. Your table holds the job title, a public G
 Paste [setup.txt](./setup.txt) into Zapier Copilot or configure these steps yourself.
 
 1. Choose **Zapier Tables → New Record** on Interview shortlist. Test the trigger and choose the Backend engineer row. Using New Record keeps the draft update from triggering itself.
-2. Choose **Zapier Tables → Update Record** on the same table. Set **Record ID** to the trigger’s Record ID field so it changes with each row. Leave Role and Gate Link untouched.
-3. Set **Invitation** to the text below. Replace each bracketed label with the matching field from the trigger using the field picker. Set **Review** to `https://imhuman.cc/app?tab=employer`.
+2. Choose **Zapier Tables → Update Record** on the same table. Set **Record ID** to the trigger’s Record ID field so it changes with each row. Leave Role and Gate Link blank in this action, including any URL and Label inputs. This keeps the original job details intact.
+3. Set **Invitation** to the text below. Replace each bracketed label with the matching field from the trigger using the field picker. If Gate Link has separate URL and Label fields, use the URL from the trigger. Avoid pasting the sample address because every job would then send applicants to that same example. Set **Review** to `https://imhuman.cc/app?tab=employer`.
 
 > Thanks for applying for [Role]. Before we meet, please open [Gate Link] to see the requested checks. It is free for you. You decide whether to share your result with us. Reply here if you need another way to do the check.
 
