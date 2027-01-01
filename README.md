@@ -4,6 +4,8 @@
 
 One file. Eight tests. Two intentional failures. Run a 25-minute pairing exercise or practice offline. No packages, network calls, accounts or telemetry.
 
+> **Try the 30-second live verification demo (no account or ATS required):** run an isolated V8 coding check, trigger our AST copy-paste detector across 11 renamed variables, and compare a Clean Pass against a Flagged Candidate report at [imhuman.cc/demo](https://imhuman.cc/demo?utm_source=github&utm_medium=readme&utm_campaign=live-demo).
+
 ## The disappearing seats
 
 A ticket site sometimes shows a full venue after seats should have become available. Fix the function that reports how many seats are free after each event.
@@ -49,7 +51,7 @@ If you want to discuss a past project without asking for code, use the [remote i
 
 ## For screening before a call
 
-ImHuman gives applicants a separate coding task and asks them to explain their answer aloud. They choose whether to share a Work Passport. You can [try a sample result](https://imhuman.cc/sample-passport?field=software-eng&checks=skill_sandbox&opens=1&utm_source=github&utm_medium=template&utm_campaign=backend-interview) or [set up a free check for your own vacancy](https://imhuman.cc/gate-link?field=software-eng&checks=skill_sandbox&from=interview-kit&utm_source=github&utm_medium=template&utm_campaign=backend-interview). Opening an applicant’s shared result costs one credit.
+ImHuman gives applicants a separate coding task and asks them to explain their answer aloud. They choose whether to share a Work Passport. You can [run the 30-second live VM demo and compare a Pass vs. Flag report](https://imhuman.cc/demo?utm_source=github&utm_medium=template&utm_campaign=backend-interview), [estimate shortlist costs and print a hiring brief](https://imhuman.cc/sample-passport?field=software-eng&checks=skill_sandbox&opens=1&utm_source=github&utm_medium=template&utm_campaign=backend-interview), or [set up a free check for your own vacancy](https://imhuman.cc/gate-link?field=software-eng&checks=skill_sandbox&from=interview-kit&utm_source=github&utm_medium=template&utm_campaign=backend-interview). Opening an applicant’s shared result costs one credit.
 
 [Draft the invitation in Zapier Tables](./shortlist/). Start with a sample job. Review the draft, then send it yourself from your hiring system. The workflow needs no candidate details.
 
@@ -61,6 +63,7 @@ You may copy and adapt the exercise, tests and scorecard for interview practice 
 
 Dealing with real-time AI interview overlays (Cluely, Interview Coder) or proxy remote candidates?
 
+- Try the [30-second interactive verification demo](https://imhuman.cc/demo?utm_source=github&utm_medium=repo&utm_campaign=ai-overlay-defense): execute clean, AI copy-paste (renamed variables), and buggy solutions against 8 hidden tests in an isolated V8 VM and inspect a full Pass vs. Flagged employer report.
 - Read [AI_OVERLAY_DEFENSE.md](./AI_OVERLAY_DEFENSE.md) for 12 live mutation follow-up prompts, proxy prevention steps, and ready-to-paste ATS invitations (Workable, Lever, Greenhouse, Ashby, Rippling, SmartRecruiters, Pinpoint, Recruitee).
 - Run `node scripts/audit-github-profile.mjs <username>` locally to inspect a candidate's public repository history before the call.
 - Test a live pre-interview verification link on your own open engineering role (fresh coding task explained aloud + GitHub ownership + interview pose check): [Test a live verification gate on your open role (8 ATS platforms supported)](https://imhuman.cc/remote-engineering?utm_source=github&utm_medium=repo&utm_campaign=ai-overlay-defense).
