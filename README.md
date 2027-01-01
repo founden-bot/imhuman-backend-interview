@@ -1,2 +1,52 @@
-# imhuman-backend-interview
-A 25-minute backend debugging interview. Python and JavaScript starters, eight runnable tests and a printable reviewer scorecard by ImHuman.
+<img src="./logo.svg" width="32" height="32" align="left" alt=""> **ImHuman** · Engineering interview kit
+
+# Backend debugging interview in Python or JavaScript
+
+One file. Eight tests. Two intentional failures. Run a 25-minute pairing exercise or practice offline. No packages, network calls, accounts or telemetry.
+
+## The disappearing seats
+
+A ticket site sometimes shows a full venue after seats should have become available. Fix the function that reports how many seats are free after each event.
+
+Allow 25 minutes. Pick one language, run the file and repair the function. Keep the existing tests, add a case of your own and explain the first incorrect result. If you run out of time, describe what you would try next.
+
+### Choose a starter
+
+- [Python](./seat_holds.py) · `python3 seat_holds.py`
+- [JavaScript](./seat-holds.cjs) · `node seat-holds.cjs`
+
+Use Python 3 or Node.js. The first run should finish with `6/8 passed` and exit with status 1. A fixed version should pass every test and exit with status 0. Keep the interface unchanged. There is space at the bottom of either file for your own tests.
+
+### Booking rules
+
+Each event is `[minute, action, id]`. An action is either `hold` or `release`. You can assume valid events and a positive integer capacity.
+
+1. Start with all seats free. Process events in the order given, even if they have the same timestamp. Times are whole minutes and never go backwards.
+2. A hold reserves one free seat for five minutes. A hold at minute 2 expires before the first event at minute 7 or later.
+3. A repeat hold for an active ID changes nothing, including its expiry. Ignore a new hold when full. An ID can be used again once its seat is free.
+4. A release frees only the seat held by that ID. Ignore unknown or repeated releases. Return one free-seat count per event, including ignored events.
+
+### Walk through this example
+
+The venue has 2 seats. Predict the free seats after each request, then explain the difference between the last row and the output of the starter.
+
+| Minute | Request | Expected free seats |
+| ---: | :--- | ---: |
+| 0 | hold A | 1 |
+| 2 | hold B | 0 |
+| 4 | hold A | 0 |
+| 6 | release B | 2 |
+
+## Run this with your team
+
+Use this template to make a private copy, or send one starter file directly. Agree on documentation and AI use in advance. Ask the developer to walk through one change and one new test. For a take-home, use a private return channel. Keep submissions and review notes out of public issues and pull requests.
+
+Use the [reviewer questions](./REVIEW.md) or [print the one-page scorecard](./scorecard.pdf). Both cover the same evidence. The exercise is public, so familiarity with it is possible. A passing run alone cannot tell you who wrote the fix.
+
+## For screening before a call
+
+ImHuman gives applicants a separate coding task and asks them to explain their answer aloud. They choose whether to share a Work Passport. You can [try a sample result](https://imhuman.cc/sample-passport?field=software-eng&checks=skill_sandbox&opens=1&utm_source=github&utm_medium=template&utm_campaign=backend-interview) or [set up a free check for your own vacancy](https://imhuman.cc/gate-link?field=software-eng&checks=skill_sandbox&from=interview-kit&utm_source=github&utm_medium=template&utm_campaign=backend-interview). Opening an applicant’s shared result costs one credit.
+
+## Reuse
+
+You may copy and adapt the exercise, tests and scorecard for interview practice and hiring. The ImHuman name and logo identify the original publisher.
