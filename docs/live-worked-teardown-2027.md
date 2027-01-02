@@ -95,3 +95,8 @@ Reproduce locally:
 chmod +x scripts/reproduce-live-teardown.sh
 ./scripts/reproduce-live-teardown.sh
 ```
+
+## Zero-Signup Browser Probe & Direct Credit Checkout
+
+- **Interactive Code-Defense & AST Probe:** [imhuman.cc/tools/code-defense](https://imhuman.cc/tools/code-defense?utm_source=github&utm_medium=worked-teardown) (live AST structural hash + renamed-variable clone check + 3 line-anchored spoken-defense questions).
+- **Direct Self-Serve Stripe Checkout (no upfront signup wall):** [imhuman.cc/pricing](https://imhuman.cc/pricing?utm_source=github&utm_medium=worked-teardown) ($25 for 5 credits, $99 for 25 credits, $299 for 100 credits, valid 12 months).
