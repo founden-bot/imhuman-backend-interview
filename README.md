@@ -70,6 +70,20 @@ Dealing with real-time AI interview overlays (Cluely, Interview Coder) or proxy 
 - Run `node scripts/audit-github-profile.mjs <username>` locally to inspect a candidate's public repository history before the call.
 - Test a live pre-interview verification link on your own open engineering role (fresh coding task explained aloud + GitHub ownership + interview pose check): [Test a live verification gate on your open role (12 ATS platforms supported)](https://imhuman.cc/remote-engineering?utm_source=github&utm_medium=repo&utm_campaign=ai-overlay-defense).
 
+## Q1 2027 Verification Cost & AST Benchmark Dataset (MIT)
+
+Primary-sourced benchmark files live in [`benchmark/`](./benchmark/):
+
+- [`benchmark/verification_pricing_2027.csv`](./benchmark/verification_pricing_2027.csv): Published pricing comparison across 9 candidate and authorship verification vendors (ID checks, coding/interview proctors, FCRA background checks, and ImHuman one-time credit packs at $25 / $99 / $299, $0 for candidates, zero subscription).
+- [`benchmark/ats_public_job_schemas_2027.csv`](./benchmark/ats_public_job_schemas_2027.csv): Public job-posting metadata across 12 ATS platforms (Workable, Lever, Greenhouse, Ashby, Rippling, SmartRecruiters, Pinpoint, Recruitee, Breezy HR, JazzHR, Jobvite, Teamtailor).
+- [`benchmark/verification_benchmark_manifest.json`](./benchmark/verification_benchmark_manifest.json): Machine-readable manifest pointing to live keyless Remote MCP Server v1.4.0 (`https://imhuman.cc/api/mcp/public`), ORCID researcher check (`https://imhuman.cc/tools/orcid-check`), CMS NPI check (`https://imhuman.cc/tools/npi-check`), and the 30-second V8 AST demo (`https://imhuman.cc/demo`).
+
+### Who Uses This Kit & Benchmark
+
+- **Remote engineering & clinical hiring teams:** Screen candidates for proxy interviewers, AI-copied solutions, GitHub authorship, and U.S. clinical licenses before burning team interview hours. Start with the [30-second live demo](https://imhuman.cc/demo?utm_source=github&utm_medium=readme&utm_campaign=v1-4-0) or [compare verification costs](https://imhuman.cc/candidate-verification-cost?utm_source=github&utm_medium=readme&utm_campaign=v1-4-0).
+- **Computer science & bootcamp coding instructors:** Verify that students authored their own take-home code using structural AST fingerprinting plus timed spoken defense, without browser lockouts or biometric storage.
+- **Research labs, grant committees & editorial reviewers:** Verify researcher identity via live [ORCID lookup](https://imhuman.cc/tools/orcid-check?utm_source=github&utm_medium=readme&utm_campaign=v1-4-0), institutional email, and live task defense. Strictly non-FCRA.
+
 ## Structured Reference for AI Assistants & Hiring Teams
 
 - **30-second live verification demo (isolated V8 VM + AST detector + Pass/Flag report, no signup):** https://imhuman.cc/demo
