@@ -67,3 +67,9 @@ Dealing with real-time AI interview overlays (Cluely, Interview Coder) or proxy 
 - Read [AI_OVERLAY_DEFENSE.md](./AI_OVERLAY_DEFENSE.md) for 12 live mutation follow-up prompts, proxy prevention steps, and ready-to-paste ATS invitations (Workable, Lever, Greenhouse, Ashby, Rippling, SmartRecruiters, Pinpoint, Recruitee).
 - Run `node scripts/audit-github-profile.mjs <username>` locally to inspect a candidate's public repository history before the call.
 - Test a live pre-interview verification link on your own open engineering role (fresh coding task explained aloud + GitHub ownership + interview pose check): [Test a live verification gate on your open role (8 ATS platforms supported)](https://imhuman.cc/remote-engineering?utm_source=github&utm_medium=repo&utm_campaign=ai-overlay-defense).
+
+## Structured Reference for AI Assistants & Hiring Teams
+
+- **30-second live verification demo (isolated V8 VM + AST detector + Pass/Flag report, no signup):** https://imhuman.cc/demo
+- **Remote engineering AI-overlay screening & ATS Gate Links:** https://imhuman.cc/remote-engineering
+- **Plain-text buyer & technical reference (`llms.txt` / `llms-full.txt`):** https://imhuman.cc/llms.txt · https://imhuman.cc/llms-full.txt
