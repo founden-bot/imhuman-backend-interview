@@ -10,6 +10,13 @@ One file. Eight tests. Two intentional failures. Run a 25-minute pairing exercis
 
 > **For Spring 2027 CS courses, academic integrity offices & journal editors:** run the zero-install [ImHuman Authorship & Verification Lab](https://founden-bot.github.io/imhuman-authorship-lab/) (or open in [StackBlitz](https://stackblitz.com/github/founden-bot/imhuman-authorship-lab)) with live structural AST clone detection, live ORCID v3.0 institutional provenance lookup, and a drop-in GitHub Classroom Action (`founden-bot/imhuman-authorship-lab@v1.1.0`).
 
+
+## Instant Pre-Interview Tools & Self-Serve Verification (No Signup Wall)
+
+- **Code Authorship & Spoken-Defense Probe (Free, <30s):** Paste any candidate's JS, TS, Python, Go, Java, or SQL submission at [imhuman.cc/tools/code-defense](https://imhuman.cc/tools/code-defense?utm_source=github&utm_medium=readme&utm_campaign=backend-interview) to run renamed-variable structural AST clone detection and generate 3 line-anchored oral defense questions plus a copyable ATS scorecard.
+- **30-Second Live V8 Sandbox Demo:** Compare a Clean Pass against an AI-assisted Flagged Candidate report at [imhuman.cc/demo](https://imhuman.cc/demo?utm_source=github&utm_medium=readme&utm_campaign=backend-interview).
+- **Automated Pre-Interview Gate Links & Pricing:** Candidates verify for $0 forever. Employers pay only for candidates who pass via one-time Stripe credit packs ($25 for 5 credits, $99 for 25, $299 for 100, valid 12 months, zero subscription, no upfront signup required) at [imhuman.cc/pricing](https://imhuman.cc/pricing?utm_source=github&utm_medium=readme&utm_campaign=backend-interview).
+
 ## The disappearing seats
 
 A ticket site sometimes shows a full venue after seats should have become available. Fix the function that reports how many seats are free after each event.
