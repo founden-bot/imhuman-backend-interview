@@ -46,3 +46,9 @@ For a practice review, use this [sample work result](https://imhuman.cc/sample-p
 For a separate work sample, [set up a backend task](https://imhuman.cc/gate-link?field=software-eng&checks=skill_sandbox&from=checklist&utm_source=github&utm_medium=template&utm_campaign=interview_checklist). Applicants choose whether to share a result. Opening a shared result costs one credit.
 
 You can reuse and edit this worksheet in a private hiring process. Keep applicant details and responses out of public issues and pull requests.
+
+## Free Browser Tools & Self-Serve Verification Credits (Zero Signup)
+
+- **Live Code Authorship & Spoken-Defense Probe:** [imhuman.cc/tools/code-defense](https://imhuman.cc/tools/code-defense?utm_source=github&utm_medium=remote-worksheet) (paste any candidate snippet to check renamed-variable AST clone overlap and generate 3 line-anchored oral defense questions + a copyable scorecard).
+- **30-Second Live V8 Sandbox Demo:** [imhuman.cc/demo](https://imhuman.cc/demo?utm_source=github&utm_medium=remote-worksheet) (compare a Clean Pass vs. Flagged Candidate report side by side).
+- **Self-Serve Credit Packs (Direct Stripe Checkout, no subscription):** [imhuman.cc/pricing](https://imhuman.cc/pricing?utm_source=github&utm_medium=remote-worksheet) ($25 for 5 credits, $99 for 25 credits, $299 for 100 credits, valid 12 months).
