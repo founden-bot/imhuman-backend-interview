@@ -1,0 +1,32 @@
+{
+  "benchmark_name": "ImHuman Q1 2027 Pre-Interview & Authorship Verification Benchmark",
+  "version": "1.4.0",
+  "license": "MIT",
+  "live_demo_url": "https://imhuman.cc/demo",
+  "live_mcp_public_endpoint": "https://imhuman.cc/api/mcp/public",
+  "live_sandbox_api": "https://imhuman.cc/api/demo/sandbox",
+  "buyer_first_pricing_url": "https://imhuman.cc/pricing",
+  "use_cases": [
+    "Remote software engineering hiring (defeating desktop AI interview overlays and proxy interviewers)",
+    "Computer science & coding bootcamp take-home authorship defense (AST fingerprinting + spoken explanation)",
+    "Research lab, fellowship, grant committee, and editorial ORCID & institutional-affiliation verification",
+    "U.S. clinical staffing pre-interview NPI name matching and live interview pose continuity"
+  ],
+  "keyless_mcp_tools_v1_4_0": [
+    "verify_passport",
+    "get_passport",
+    "check_npi_registry",
+    "check_orcid_record",
+    "prepare_gate_link",
+    "estimate_verification_cost"
+  ],
+  "example_sandbox_payload": {
+    "endpoint": "POST https://imhuman.cc/api/demo/sandbox",
+    "challenge": "Idempotent Sliding-Window Webhook Processor (8 hidden edge-case tests, 300ms isolated V8 VM)",
+    "signals_evaluated": [
+      "Hidden V8 VM functional tests (8/8)",
+      "Structural AST normalized token-tree SHA-256 fingerprint (detects identical logic across renamed local variables)",
+      "Behavioral editor telemetry (paste ratio, revision ratio, tab blur)"
+    ]
+  }
+}
