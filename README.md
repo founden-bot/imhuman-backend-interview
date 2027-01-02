@@ -6,6 +6,8 @@ One file. Eight tests. Two intentional failures. Run a 25-minute pairing exercis
 
 > **Try the 30-second live verification demo (no account or ATS required):** run an isolated V8 coding check, trigger our AST copy-paste detector across 11 renamed variables, and compare a Clean Pass against a Flagged Candidate report at [imhuman.cc/demo](https://imhuman.cc/demo?utm_source=github&utm_medium=readme&utm_campaign=live-demo).
 
+> **Read the Q1 2027 live worked teardown (real JSON, AST hashes & reproducible `curl` script):** [docs/live-worked-teardown-2027.md](./docs/live-worked-teardown-2027.md) · [scripts/reproduce-live-teardown.sh](./scripts/reproduce-live-teardown.sh)
+
 ## The disappearing seats
 
 A ticket site sometimes shows a full venue after seats should have become available. Fix the function that reports how many seats are free after each event.
