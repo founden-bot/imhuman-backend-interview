@@ -1,0 +1,13 @@
+ats_id,ats_name,domain,public_job_url_pattern,public_metadata_source,supported_by_imhuman_gate_link
+workable,Workable,workable.com,https://apply.workable.com/<board>/j/<shortcode>/,Widget JSON API (/api/v1/widget/accounts/<board>),yes
+lever,Lever,lever.co,https://jobs.lever.co/<company>/<uuid>,JobPosting JSON-LD,yes
+greenhouse,Greenhouse,greenhouse.com,https://boards.greenhouse.io/<board>/jobs/<id>,Boards JSON API (boards-api.greenhouse.io/v1/boards/<board>/jobs/<id>),yes
+ashby,Ashby,ashbyhq.com,https://jobs.ashbyhq.com/<board>/<uuid>,JobPosting JSON-LD,yes
+rippling,Rippling,rippling.com,https://ats.rippling.com/<board>/jobs/<uuid>,Public ATS JSON API (api.rippling.com/platform/api/ats/v1/board/<board>/jobs/<uuid>),yes
+smartrecruiters,SmartRecruiters,smartrecruiters.com,https://jobs.smartrecruiters.com/<company>/<id>,Public Postings JSON API (api.smartrecruiters.com/v1/companies/<company>/postings/<id>),yes
+pinpoint,Pinpoint,pinpointhq.com,https://<company>.pinpointhq.com/en/postings/<uuid>,JobPosting JSON-LD,yes
+recruitee,Recruitee,recruitee.com,https://<company>.recruitee.com/o/<slug>,Public Offers JSON API (/api/offers/<slug>),yes
+breezy,Breezy HR,breezy.hr,https://<company>.breezy.hr/p/<id>-<slug>,Public Board JSON (/json),yes
+jazzhr,JazzHR,jazzhr.com,https://<company>.applytojob.com/apply/<id>/<slug>,JobPosting JSON-LD,yes
+jobvite,Jobvite,jobvite.com,https://jobs.jobvite.com/<company>/job/<id>,JobPosting JSON-LD / og:title + .jv-header,yes
+teamtailor,Teamtailor,teamtailor.com,https://<company>.teamtailor.com/jobs/<id>-<slug>,JobPosting JSON-LD,yes
