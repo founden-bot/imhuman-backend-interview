@@ -91,3 +91,10 @@ Primary-sourced benchmark files live in [`benchmark/`](./benchmark/):
 - **30-second live verification demo (isolated V8 VM + AST detector + Pass/Flag report, no signup):** https://imhuman.cc/demo
 - **Remote engineering AI-overlay screening & ATS Gate Links:** https://imhuman.cc/remote-engineering
 - **Plain-text buyer & technical reference (`llms.txt` / `llms-full.txt`):** https://imhuman.cc/llms.txt · https://imhuman.cc/llms-full.txt
+
+## 2027 Verification Field Guide, Docs Portal & Multi-Track Automation
+
+- **2027 Human Authorship & Candidate Verification Field Guide (2-page CC BY 4.0 PDF):** https://imhuman-authorship-lab.readthedocs.io/en/latest/ImHuman-2027-Authorship-Verification-Field-Guide.pdf
+- **Read the Docs Technical Portal (with `llms.txt`):** https://imhuman-authorship-lab.readthedocs.io/en/latest/
+- **Ready-to-Import n8n Verification Workflow JSON (Engineering AST, CMS NPI, ORCID v3.0):** https://github.com/founden-bot/imhuman-authorship-lab/blob/main/workflows/imhuman-n8n-verification-pipeline.json
+- **2027 Screening Cost Calculator & Prepaid Employer Packs ($0 for candidates; $25/5, $99/25, $299/100, zero subscriptions):** https://imhuman.cc/candidate-verification-cost | https://imhuman.cc/employers
