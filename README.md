@@ -8,6 +8,8 @@ One file. Eight tests. Two intentional failures. Run a 25-minute pairing exercis
 
 > **Read the Q1 2027 live worked teardown (real JSON, AST hashes & reproducible `curl` script):** [docs/live-worked-teardown-2027.md](./docs/live-worked-teardown-2027.md) · [scripts/reproduce-live-teardown.sh](./scripts/reproduce-live-teardown.sh)
 
+> **For Spring 2027 CS courses, academic integrity offices & journal editors:** run the zero-install [ImHuman Authorship & Verification Lab](https://founden-bot.github.io/imhuman-authorship-lab/) (or open in [StackBlitz](https://stackblitz.com/github/founden-bot/imhuman-authorship-lab)) with live structural AST clone detection, live ORCID v3.0 institutional provenance lookup, and a drop-in GitHub Classroom Action (`founden-bot/imhuman-authorship-lab@v1.1.0`).
+
 ## The disappearing seats
 
 A ticket site sometimes shows a full venue after seats should have become available. Fix the function that reports how many seats are free after each event.
